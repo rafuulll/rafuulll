@@ -1,32 +1,44 @@
 # Olá, eu sou o Rafael
 
-Estudante de **Engenharia da Computação na FACENS** (6º semestre). Construo **agentes de IA, automações no n8n e produtos com Next.js, Python e SQL**, do problema ao produto funcionando.
+Estudante de Engenharia da Computação na FACENS, com o 6º semestre
+concluído. Desenvolvo aplicações web, integrações e agentes de IA,
+buscando entender o problema e testar as soluções que construo.
 
-Busco estágio como **AI Builder, AI Engineering ou dados**.
+Busco estágio em desenvolvimento de software, back-end, full stack
+ou agentes de IA.
 
 ## Projetos
 
-| Projeto | O que é | Stack |
-| --- | --- | --- |
-| [Agente de agendamento no WhatsApp](https://github.com/rafuulll/agente-barbearia-n8n) | Agente de IA que agenda, cancela e evita duplicidade no Google Agenda, com lembrete automático 1 hora antes | n8n, Groq, WAHA, Docker |
-| [CareTwin](https://github.com/rafuulll/caretwin) | Pulseira e app que comparam cada pessoa com o próprio normal de passos e sono e avisam a família (projeto que lidero, equipe de 3) | Next.js, TypeScript, Supabase, ESP32-S3 |
-| [Industrial Analytics](https://github.com/rafuulll/industrial-analytics) | Pipeline com OEE, Pareto e carta de controle que sinalizou falhas simuladas até 23 dias antes do impacto | Python, pandas, SQL, pytest |
-| [Casa Inteligente](https://github.com/rafuulll/projeto-casa-inteligente-upx) | Controle de dispositivos por dashboard e por comandos em linguagem natural com LLM (projeto em equipe) | React, Node.js, MQTT, ESP32, Groq |
-| [EcoTrack](https://github.com/rafuulll/ecotrack) | API REST para o ciclo de vida de produtos, com Swagger e Docker Compose | Java, Spring Boot, MySQL |
+- [Agente de atendimento no WhatsApp](https://github.com/rafuulll/agente-de-ia-whatsapp)
+  — Agente em desenvolvimento para uma profissional de beleza, com
+  Python, FastAPI, Gemini e SQLite. Consulta horários e registra reservas.
 
-## Stack
+- [CareTwin](https://github.com/rafuulll/caretwin)
+  — Pulseira e aplicação web para acompanhamento de passos e sono
+  estimados. Projeto acadêmico que lidero em uma equipe de três pessoas.
+  Usa Next.js, TypeScript, Supabase e ESP32-S3.
 
-- **IA e automação:** n8n, agentes de IA, prompt engineering, APIs de LLM (Groq, Ollama), Claude Code
-- **Linguagens:** Python, TypeScript, JavaScript, Java, SQL
-- **Desenvolvimento:** Next.js, React, Node.js, Spring Boot, APIs REST, Docker, Supabase, PostgreSQL
-- **Dados:** pandas, NumPy, Matplotlib, SQLite, pytest
-- **IoT:** ESP32, MQTT
+- [Site e portfólio de Julia Maschietto](https://julia-maschietto-site.vercel.app/)
+  — Site profissional desenvolvido como freelancer para apresentar
+  serviços e projetos de uma estrategista de marca.
 
-## Agora
+- [EcoTrack](https://github.com/rafuulll/ecotrack)
+  — Sistema para acompanhar produtos de brechós da curadoria à venda,
+  com Java, Spring Boot, MySQL e Docker Compose.
 
-- Finalizando o **CareTwin** para a apresentação de novembro: montagem da pulseira com ESP32-S3 e explicações dos dados em linguagem natural com um LLM local (Ollama)
-- Estudando agentes de IA (IBM SkillsBuild) e engenharia de software com IA (imersão Alura e Google)
+- [Agente de agendamento com n8n](https://github.com/rafuulll/agente-barbearia-n8n)
+  — Agente que consulta horários, agenda e cancela pelo WhatsApp,
+  com integração ao Google Agenda.
+
+## Tecnologias
+
+Python, FastAPI, JavaScript, TypeScript, React, Next.js, Java,
+Spring Boot, SQL, PostgreSQL, SQLite, Git, Docker e pytest.
+
+Também uso ferramentas de IA, como Codex e Claude Code, para
+investigar problemas, implementar funcionalidades e estudar.
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/rafaelmaschietto/) · rafammastro@gmail.com
+[LinkedIn](https://www.linkedin.com/in/rafaelmaschietto/) ·
+rafammastro@gmail.com
